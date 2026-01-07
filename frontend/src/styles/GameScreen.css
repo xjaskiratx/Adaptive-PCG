@@ -1,0 +1,59 @@
+.game-screen {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  min-height: 100vh;
+  width: 100%;
+  padding: 30px 0;
+  gap: 25px;
+  background: radial-gradient(circle at top, #0a0f1f, #06080f);
+  color: #fff;
+  transition: background 0.5s ease, color 0.5s ease;
+}
+
+/* Light mode variation */
+body[data-theme="light"] .game-screen {
+  background: radial-gradient(circle at top, #b0b0b0ff, #a8a8a8ff);
+  color: #000;
+}
+
+/* Smooth transitions when toggling theme/color */
+.game-screen * {
+  transition: all 0.3s ease;
+}
+
+.game-over-message {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 30px;
+  border: 1px solid var(--accent);
+  border-radius: 16px;
+  background: rgba(0, 0, 0, 0.2);
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.4);
+  text-align: center;
+}
+
+.game-over-message button {
+  padding: 10px 22px;
+  border-radius: 999px;
+  border: none;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease;
+}
+
+.game-over-message button:hover {
+  transform: translateY(-2px);
+}
+
+/* Optional scroll padding */
+html, body {
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}

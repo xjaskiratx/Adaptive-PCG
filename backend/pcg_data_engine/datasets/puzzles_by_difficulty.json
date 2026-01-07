@@ -1,0 +1,2502 @@
+[
+  {
+    "expression": "8 + 1",
+    "answer": 9,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "6 - 7",
+    "answer": -1,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "5 + 9",
+    "answer": 14,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "2 + 4",
+    "answer": 6,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "3 + 9",
+    "answer": 12,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "8 + 9",
+    "answer": 17,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "2 - 8",
+    "answer": -6,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "6 + 3",
+    "answer": 9,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "4 - 1",
+    "answer": 3,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "4 + 2",
+    "answer": 6,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "2 - 8",
+    "answer": -6,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "9 - 4",
+    "answer": 5,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "8 + 8",
+    "answer": 16,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "4 - 2",
+    "answer": 2,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "5 + 5",
+    "answer": 10,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "6 + 7",
+    "answer": 13,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "7 + 4",
+    "answer": 11,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "7 - 4",
+    "answer": 3,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "9 - 8",
+    "answer": 1,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "8 - 4",
+    "answer": 4,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "5 + 8",
+    "answer": 13,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "9 + 6",
+    "answer": 15,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "2 + 7",
+    "answer": 9,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "6 - 2",
+    "answer": 4,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "7 + 7",
+    "answer": 14,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "7 + 6",
+    "answer": 13,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "4 - 8",
+    "answer": -4,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "8 + 2",
+    "answer": 10,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "9 - 9",
+    "answer": 0,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "5 - 1",
+    "answer": 4,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "5 + 8",
+    "answer": 13,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "6 + 5",
+    "answer": 11,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "8 + 9",
+    "answer": 17,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "2 - 3",
+    "answer": -1,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "9 - 4",
+    "answer": 5,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "2 + 2",
+    "answer": 4,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "2 + 8",
+    "answer": 10,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "8 + 6",
+    "answer": 14,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "5 - 7",
+    "answer": -2,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "1 + 5",
+    "answer": 6,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "8 + 2",
+    "answer": 10,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "4 + 2",
+    "answer": 6,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "3 - 5",
+    "answer": -2,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "7 + 7",
+    "answer": 14,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "7 + 7",
+    "answer": 14,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "8 + 9",
+    "answer": 17,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "3 + 2",
+    "answer": 5,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "6 + 9",
+    "answer": 15,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "6 + 5",
+    "answer": 11,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "9 - 5",
+    "answer": 4,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "9 - 6",
+    "answer": 3,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "5 + 6",
+    "answer": 11,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "3 + 9",
+    "answer": 12,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "6 - 1",
+    "answer": 5,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "6 - 6",
+    "answer": 0,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "4 - 9",
+    "answer": -5,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "6 - 2",
+    "answer": 4,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "3 - 3",
+    "answer": 0,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "7 - 4",
+    "answer": 3,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "7 - 1",
+    "answer": 6,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "6 + 4",
+    "answer": 10,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "2 - 5",
+    "answer": -3,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "4 + 6",
+    "answer": 10,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "9 - 3",
+    "answer": 6,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "4 - 3",
+    "answer": 1,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "6 + 2",
+    "answer": 8,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "9 + 8",
+    "answer": 17,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "8 - 2",
+    "answer": 6,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "7 - 5",
+    "answer": 2,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "4 - 6",
+    "answer": -2,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "9 + 5",
+    "answer": 14,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "1 - 6",
+    "answer": -5,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "4 - 1",
+    "answer": 3,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "5 - 3",
+    "answer": 2,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "1 - 3",
+    "answer": -2,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "4 - 4",
+    "answer": 0,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "2 + 4",
+    "answer": 6,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "1 + 1",
+    "answer": 2,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "1 + 5",
+    "answer": 6,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "3 - 3",
+    "answer": 0,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "7 + 9",
+    "answer": 16,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "1 - 4",
+    "answer": -3,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "6 + 6",
+    "answer": 12,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "5 - 4",
+    "answer": 1,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "3 + 1",
+    "answer": 4,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "1 + 7",
+    "answer": 8,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "3 + 7",
+    "answer": 10,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "7 - 9",
+    "answer": -2,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "5 - 4",
+    "answer": 1,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "4 + 3",
+    "answer": 7,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "7 - 2",
+    "answer": 5,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "8 + 2",
+    "answer": 10,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "9 - 7",
+    "answer": 2,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "3 - 5",
+    "answer": -2,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "1 - 4",
+    "answer": -3,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "5 - 2",
+    "answer": 3,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "7 + 3",
+    "answer": 10,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "5 - 3",
+    "answer": 2,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "6 - 4",
+    "answer": 2,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "2 - 3",
+    "answer": -1,
+    "difficulty_level": 1
+  },
+  {
+    "expression": "89 + 9",
+    "answer": 98,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "64 + 4",
+    "answer": 68,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "35 + 9",
+    "answer": 44,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "33 + 2",
+    "answer": 35,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "88 - 2",
+    "answer": 86,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "36 - 2",
+    "answer": 34,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "78 + 8",
+    "answer": 86,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "20 + 2",
+    "answer": 22,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "40 + 1",
+    "answer": 41,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "15 - 8",
+    "answer": 7,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "34 + 3",
+    "answer": 37,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "99 + 4",
+    "answer": 103,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "75 - 7",
+    "answer": 68,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "54 - 7",
+    "answer": 47,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "93 - 6",
+    "answer": 87,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "66 - 8",
+    "answer": 58,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "92 - 1",
+    "answer": 91,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "17 - 6",
+    "answer": 11,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "57 + 9",
+    "answer": 66,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "43 + 9",
+    "answer": 52,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "58 - 7",
+    "answer": 51,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "15 - 1",
+    "answer": 14,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "26 + 9",
+    "answer": 35,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "12 + 5",
+    "answer": 17,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "98 - 6",
+    "answer": 92,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "34 - 8",
+    "answer": 26,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "22 - 3",
+    "answer": 19,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "20 - 1",
+    "answer": 19,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "53 - 3",
+    "answer": 50,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "75 - 6",
+    "answer": 69,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "46 + 4",
+    "answer": 50,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "35 + 1",
+    "answer": 36,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "19 - 2",
+    "answer": 17,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "48 - 7",
+    "answer": 41,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "92 + 2",
+    "answer": 94,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "16 + 2",
+    "answer": 18,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "10 - 6",
+    "answer": 4,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "13 + 3",
+    "answer": 16,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "34 - 9",
+    "answer": 25,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "43 - 5",
+    "answer": 38,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "78 - 3",
+    "answer": 75,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "12 - 2",
+    "answer": 10,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "35 + 1",
+    "answer": 36,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "92 + 9",
+    "answer": 101,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "92 + 4",
+    "answer": 96,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "93 + 3",
+    "answer": 96,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "90 - 2",
+    "answer": 88,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "99 + 8",
+    "answer": 107,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "43 + 5",
+    "answer": 48,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "64 - 5",
+    "answer": 59,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "13 + 9",
+    "answer": 22,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "95 - 5",
+    "answer": 90,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "54 - 3",
+    "answer": 51,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "11 + 7",
+    "answer": 18,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "52 - 1",
+    "answer": 51,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "85 - 1",
+    "answer": 84,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "35 + 5",
+    "answer": 40,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "19 + 1",
+    "answer": 20,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "72 + 7",
+    "answer": 79,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "73 + 3",
+    "answer": 76,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "93 + 5",
+    "answer": 98,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "60 + 7",
+    "answer": 67,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "75 + 5",
+    "answer": 80,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "98 + 6",
+    "answer": 104,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "11 + 6",
+    "answer": 17,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "15 - 1",
+    "answer": 14,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "72 + 2",
+    "answer": 74,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "53 - 3",
+    "answer": 50,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "53 - 7",
+    "answer": 46,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "79 - 9",
+    "answer": 70,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "23 - 4",
+    "answer": 19,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "15 - 9",
+    "answer": 6,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "64 - 7",
+    "answer": 57,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "56 - 9",
+    "answer": 47,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "54 + 9",
+    "answer": 63,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "18 + 4",
+    "answer": 22,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "70 - 6",
+    "answer": 64,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "69 + 5",
+    "answer": 74,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "46 - 6",
+    "answer": 40,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "79 + 5",
+    "answer": 84,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "59 - 3",
+    "answer": 56,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "20 - 9",
+    "answer": 11,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "58 - 8",
+    "answer": 50,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "48 - 6",
+    "answer": 42,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "54 - 1",
+    "answer": 53,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "60 + 7",
+    "answer": 67,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "16 - 6",
+    "answer": 10,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "49 - 6",
+    "answer": 43,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "42 + 9",
+    "answer": 51,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "28 - 7",
+    "answer": 21,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "58 - 6",
+    "answer": 52,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "56 - 4",
+    "answer": 52,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "80 + 2",
+    "answer": 82,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "77 + 4",
+    "answer": 81,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "83 - 9",
+    "answer": 74,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "79 - 6",
+    "answer": 73,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "52 + 9",
+    "answer": 61,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "46 + 3",
+    "answer": 49,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "23 - 7",
+    "answer": 16,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "34 + 6",
+    "answer": 40,
+    "difficulty_level": 2
+  },
+  {
+    "expression": "5 * 2",
+    "answer": 10,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "2 * 8",
+    "answer": 16,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "7 / 8",
+    "answer": 0.88,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "7 * 7",
+    "answer": 49,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "2 / 9",
+    "answer": 0.22,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "9 / 9",
+    "answer": 1.0,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "6 / 4",
+    "answer": 1.5,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "4 * 4",
+    "answer": 16,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "6 / 4",
+    "answer": 1.5,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "8 * 3",
+    "answer": 24,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "6 * 6",
+    "answer": 36,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "7 * 7",
+    "answer": 49,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "8 * 2",
+    "answer": 16,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "8 * 9",
+    "answer": 72,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "2 / 2",
+    "answer": 1.0,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "4 * 2",
+    "answer": 8,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "5 * 2",
+    "answer": 10,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "7 * 7",
+    "answer": 49,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "2 / 7",
+    "answer": 0.29,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "3 * 8",
+    "answer": 24,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "9 * 2",
+    "answer": 18,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "2 / 6",
+    "answer": 0.33,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "5 * 4",
+    "answer": 20,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "9 / 8",
+    "answer": 1.12,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "3 / 3",
+    "answer": 1.0,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "9 * 2",
+    "answer": 18,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "4 * 2",
+    "answer": 8,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "4 / 7",
+    "answer": 0.57,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "3 / 3",
+    "answer": 1.0,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "8 / 3",
+    "answer": 2.67,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "2 / 2",
+    "answer": 1.0,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "6 * 4",
+    "answer": 24,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "9 * 3",
+    "answer": 27,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "9 / 9",
+    "answer": 1.0,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "5 / 3",
+    "answer": 1.67,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "2 * 7",
+    "answer": 14,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "5 * 9",
+    "answer": 45,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "4 * 6",
+    "answer": 24,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "5 / 4",
+    "answer": 1.25,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "9 * 2",
+    "answer": 18,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "6 / 9",
+    "answer": 0.67,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "5 * 5",
+    "answer": 25,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "7 * 8",
+    "answer": 56,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "6 / 3",
+    "answer": 2.0,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "4 / 4",
+    "answer": 1.0,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "5 / 8",
+    "answer": 0.62,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "8 * 8",
+    "answer": 64,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "4 / 3",
+    "answer": 1.33,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "8 / 3",
+    "answer": 2.67,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "2 * 4",
+    "answer": 8,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "5 * 8",
+    "answer": 40,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "9 * 9",
+    "answer": 81,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "8 / 9",
+    "answer": 0.89,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "7 / 8",
+    "answer": 0.88,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "4 / 6",
+    "answer": 0.67,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "4 / 5",
+    "answer": 0.8,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "9 / 2",
+    "answer": 4.5,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "6 / 4",
+    "answer": 1.5,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "3 * 4",
+    "answer": 12,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "7 / 7",
+    "answer": 1.0,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "5 * 7",
+    "answer": 35,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "4 / 7",
+    "answer": 0.57,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "2 * 5",
+    "answer": 10,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "7 / 8",
+    "answer": 0.88,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "4 / 7",
+    "answer": 0.57,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "4 * 9",
+    "answer": 36,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "5 / 9",
+    "answer": 0.56,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "9 / 5",
+    "answer": 1.8,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "6 * 5",
+    "answer": 30,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "7 / 8",
+    "answer": 0.88,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "3 / 9",
+    "answer": 0.33,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "2 / 6",
+    "answer": 0.33,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "6 / 2",
+    "answer": 3.0,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "4 * 3",
+    "answer": 12,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "3 / 2",
+    "answer": 1.5,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "7 / 3",
+    "answer": 2.33,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "9 * 4",
+    "answer": 36,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "5 * 5",
+    "answer": 25,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "5 * 2",
+    "answer": 10,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "7 / 5",
+    "answer": 1.4,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "5 * 5",
+    "answer": 25,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "3 / 4",
+    "answer": 0.75,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "8 * 2",
+    "answer": 16,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "6 / 3",
+    "answer": 2.0,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "2 * 4",
+    "answer": 8,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "9 / 2",
+    "answer": 4.5,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "6 / 9",
+    "answer": 0.67,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "2 * 6",
+    "answer": 12,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "3 / 8",
+    "answer": 0.38,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "6 * 4",
+    "answer": 24,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "9 / 8",
+    "answer": 1.12,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "4 / 2",
+    "answer": 2.0,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "3 / 3",
+    "answer": 1.0,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "7 * 2",
+    "answer": 14,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "8 / 4",
+    "answer": 2.0,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "5 / 9",
+    "answer": 0.56,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "8 * 7",
+    "answer": 56,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "8 / 6",
+    "answer": 1.33,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "6 / 8",
+    "answer": 0.75,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "3 / 9",
+    "answer": 0.33,
+    "difficulty_level": 3
+  },
+  {
+    "expression": "9 + 2 / 2",
+    "answer": 10.0,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "8 + 9 / 1",
+    "answer": 17.0,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "4 - 9 * 4",
+    "answer": -32,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "6 - 6 * 4",
+    "answer": -18,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "3 - 8 / 6",
+    "answer": 1.67,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "6 - 4 * 8",
+    "answer": -26,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "6 + 2 * 5",
+    "answer": 16,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "2 + 9 / 8",
+    "answer": 3.12,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "4 + 7 / 8",
+    "answer": 4.88,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "1 + 3 * 2",
+    "answer": 7,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "5 - 8 / 7",
+    "answer": 3.86,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "7 + 6 * 1",
+    "answer": 13,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "6 + 9 / 1",
+    "answer": 15.0,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "7 + 7 / 9",
+    "answer": 7.78,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "2 + 8 * 3",
+    "answer": 26,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "1 + 4 / 5",
+    "answer": 1.8,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "7 - 3 / 7",
+    "answer": 6.57,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "2 + 7 / 9",
+    "answer": 2.78,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "4 + 4 / 3",
+    "answer": 5.33,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "3 - 1 / 8",
+    "answer": 2.88,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "8 + 6 / 3",
+    "answer": 10.0,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "4 - 3 * 7",
+    "answer": -17,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "2 - 4 * 4",
+    "answer": -14,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "9 + 5 / 6",
+    "answer": 9.83,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "6 - 7 * 9",
+    "answer": -57,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "6 + 7 * 7",
+    "answer": 55,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "2 - 6 / 9",
+    "answer": 1.33,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "3 + 1 * 9",
+    "answer": 12,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "3 + 4 / 1",
+    "answer": 7.0,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "1 - 6 * 5",
+    "answer": -29,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "2 + 5 / 3",
+    "answer": 3.67,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "6 + 5 / 7",
+    "answer": 6.71,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "2 + 8 / 3",
+    "answer": 4.67,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "4 + 1 * 8",
+    "answer": 12,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "4 - 7 / 1",
+    "answer": -3.0,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "3 + 7 * 7",
+    "answer": 52,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "1 + 7 / 3",
+    "answer": 3.33,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "1 - 9 * 3",
+    "answer": -26,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "5 + 1 / 1",
+    "answer": 6.0,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "7 - 1 / 7",
+    "answer": 6.86,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "7 + 7 * 2",
+    "answer": 21,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "5 - 4 / 9",
+    "answer": 4.56,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "9 + 6 * 6",
+    "answer": 45,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "5 - 4 / 2",
+    "answer": 3.0,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "1 - 9 * 7",
+    "answer": -62,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "9 + 1 * 9",
+    "answer": 18,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "9 - 1 / 6",
+    "answer": 8.83,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "8 + 3 * 8",
+    "answer": 32,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "6 + 2 * 9",
+    "answer": 24,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "1 - 6 / 6",
+    "answer": 0.0,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "2 + 8 / 8",
+    "answer": 3.0,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "1 + 6 * 5",
+    "answer": 31,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "2 + 3 * 3",
+    "answer": 11,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "7 + 3 * 5",
+    "answer": 22,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "3 - 6 * 8",
+    "answer": -45,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "3 + 5 / 8",
+    "answer": 3.62,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "7 + 1 * 3",
+    "answer": 10,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "2 - 1 * 3",
+    "answer": -1,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "5 - 1 / 4",
+    "answer": 4.75,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "4 + 6 / 7",
+    "answer": 4.86,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "9 - 3 * 7",
+    "answer": -12,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "6 - 5 / 3",
+    "answer": 4.33,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "2 - 1 / 2",
+    "answer": 1.5,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "5 + 7 * 6",
+    "answer": 47,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "7 + 4 / 8",
+    "answer": 7.5,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "5 - 2 / 9",
+    "answer": 4.78,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "6 - 2 / 4",
+    "answer": 5.5,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "7 + 2 * 3",
+    "answer": 13,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "6 - 7 / 7",
+    "answer": 5.0,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "2 + 3 * 4",
+    "answer": 14,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "2 + 3 / 5",
+    "answer": 2.6,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "4 + 4 * 9",
+    "answer": 40,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "6 + 8 / 3",
+    "answer": 8.67,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "4 + 3 / 8",
+    "answer": 4.38,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "7 + 1 / 9",
+    "answer": 7.11,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "4 - 8 / 9",
+    "answer": 3.11,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "4 - 6 / 8",
+    "answer": 3.25,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "9 + 1 / 6",
+    "answer": 9.17,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "6 + 7 / 7",
+    "answer": 7.0,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "3 + 9 * 5",
+    "answer": 48,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "1 - 8 / 5",
+    "answer": -0.6,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "8 - 3 * 6",
+    "answer": -10,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "3 + 5 * 2",
+    "answer": 13,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "3 - 8 * 2",
+    "answer": -13,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "6 + 7 / 6",
+    "answer": 7.17,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "4 + 6 / 7",
+    "answer": 4.86,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "4 + 1 / 4",
+    "answer": 4.25,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "1 + 5 * 1",
+    "answer": 6,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "7 - 5 / 5",
+    "answer": 6.0,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "2 - 3 / 1",
+    "answer": -1.0,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "6 + 1 / 9",
+    "answer": 6.11,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "9 - 9 / 6",
+    "answer": 7.5,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "2 + 5 / 3",
+    "answer": 3.67,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "4 - 2 * 2",
+    "answer": 0,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "7 - 1 * 7",
+    "answer": 0,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "1 + 6 * 8",
+    "answer": 49,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "5 - 6 / 3",
+    "answer": 3.0,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "1 - 6 / 8",
+    "answer": 0.25,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "2 + 3 * 5",
+    "answer": 17,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "6 + 8 / 9",
+    "answer": 6.89,
+    "difficulty_level": 4
+  },
+  {
+    "expression": "8 / 7 + 1 + 6 ",
+    "answer": 8.14,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "4 - 5 / 1 + 2 ",
+    "answer": 1.0,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "6 + 3 + 2 / 6 ",
+    "answer": 9.33,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "4 + 6 * 2 / 8 ",
+    "answer": 5.5,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "3 - 3 / 5 * 4 ",
+    "answer": 0.6,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "2 * 1 / 9 / 1 ",
+    "answer": 0.22,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "1 + 3 - 6 + 6 ",
+    "answer": 4,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "6 - 8 * 4 - 9 ",
+    "answer": -35,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "6 - 5 * 2 / 8 ",
+    "answer": 4.75,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "9 / 5 - 1 - 6 ",
+    "answer": -5.2,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "6 * 1 / 1 + 9 ",
+    "answer": 15.0,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "2 + 4 + 7 * 7 ",
+    "answer": 55,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "9 / 4 / 4 + 3 ",
+    "answer": 3.56,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "6 - 5 + 5 * 6 ",
+    "answer": 31,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "3 * 8 / 8 / 3 ",
+    "answer": 1.0,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "4 * 2 + 6 - 2 ",
+    "answer": 12,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "4 - 3 * 5 / 6 ",
+    "answer": 1.5,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "3 * 4 * 3 - 4 ",
+    "answer": 32,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "7 - 5 - 9 - 3 ",
+    "answer": -10,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "9 / 8 / 6 + 3 ",
+    "answer": 3.19,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "2 + 3 + 9 - 2 ",
+    "answer": 12,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "1 / 1 + 7 + 1 ",
+    "answer": 9.0,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "2 * 6 / 9 * 3 ",
+    "answer": 4.0,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "3 - 1 / 4 / 1 ",
+    "answer": 2.75,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "2 / 1 / 8 - 3 ",
+    "answer": -2.75,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "4 - 6 - 9 - 5 ",
+    "answer": -16,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "7 * 6 + 7 / 5 ",
+    "answer": 43.4,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "5 * 4 * 7 - 9 ",
+    "answer": 131,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "3 * 2 + 5 / 3 ",
+    "answer": 7.67,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "7 * 3 / 2 + 6 ",
+    "answer": 16.5,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "1 + 7 / 1 * 2 ",
+    "answer": 15.0,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "3 * 5 - 5 / 6 ",
+    "answer": 14.17,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "7 + 1 - 1 / 7 ",
+    "answer": 7.86,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "7 * 8 * 4 + 5 ",
+    "answer": 229,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "2 - 4 + 7 + 2 ",
+    "answer": 7,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "9 + 8 + 1 * 8 ",
+    "answer": 25,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "1 + 4 * 6 + 5 ",
+    "answer": 30,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "4 - 3 - 1 / 3 ",
+    "answer": 0.67,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "8 / 2 - 8 + 8 ",
+    "answer": 4.0,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "6 + 9 + 5 / 2 ",
+    "answer": 17.5,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "5 / 6 * 6 / 7 ",
+    "answer": 0.71,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "5 / 3 * 2 / 1 ",
+    "answer": 3.33,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "8 + 2 * 6 * 4 ",
+    "answer": 56,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "6 + 4 + 4 + 8 ",
+    "answer": 22,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "6 * 7 + 7 - 8 ",
+    "answer": 41,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "8 * 8 + 5 + 4 ",
+    "answer": 73,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "8 * 2 / 8 + 6 ",
+    "answer": 8.0,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "5 * 4 * 2 * 2 ",
+    "answer": 80,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "9 / 1 + 2 + 7 ",
+    "answer": 18.0,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "3 * 5 / 3 * 1 ",
+    "answer": 5.0,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "5 - 7 * 3 + 9 ",
+    "answer": -7,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "2 * 2 - 9 + 3 ",
+    "answer": -2,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "8 + 7 - 2 * 7 ",
+    "answer": 1,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "4 + 9 * 6 / 8 ",
+    "answer": 10.75,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "3 - 6 - 3 / 4 ",
+    "answer": -3.75,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "6 / 7 - 4 / 9 ",
+    "answer": 0.41,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "7 / 1 - 4 + 4 ",
+    "answer": 7.0,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "3 * 2 / 8 - 9 ",
+    "answer": -8.25,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "3 + 4 / 3 * 2 ",
+    "answer": 5.67,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "8 + 1 + 2 / 8 ",
+    "answer": 9.25,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "7 + 2 * 5 / 8 ",
+    "answer": 8.25,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "2 / 7 + 7 - 2 ",
+    "answer": 5.29,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "2 * 4 * 5 - 3 ",
+    "answer": 37,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "7 / 9 - 2 + 7 ",
+    "answer": 5.78,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "7 * 3 + 3 * 6 ",
+    "answer": 39,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "5 * 9 / 3 + 8 ",
+    "answer": 23.0,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "9 * 8 - 1 * 5 ",
+    "answer": 67,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "9 * 5 * 6 / 7 ",
+    "answer": 38.57,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "5 * 3 + 6 - 3 ",
+    "answer": 18,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "7 * 2 + 3 / 8 ",
+    "answer": 14.38,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "8 - 2 + 5 - 4 ",
+    "answer": 7,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "4 + 1 * 4 * 7 ",
+    "answer": 32,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "8 + 5 - 9 + 9 ",
+    "answer": 13,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "9 * 9 * 1 * 3 ",
+    "answer": 243,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "7 + 9 / 9 / 6 ",
+    "answer": 7.17,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "7 + 7 / 2 - 1 ",
+    "answer": 9.5,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "6 / 6 + 6 - 4 ",
+    "answer": 3.0,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "6 * 7 - 2 / 1 ",
+    "answer": 40.0,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "6 - 9 + 9 * 1 ",
+    "answer": 6,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "2 - 3 - 8 + 8 ",
+    "answer": -1,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "6 * 1 * 4 * 2 ",
+    "answer": 48,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "9 * 7 - 5 + 1 ",
+    "answer": 59,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "1 / 7 - 6 + 7 ",
+    "answer": 1.14,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "5 / 2 - 9 / 5 ",
+    "answer": 0.7,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "5 / 8 / 7 - 8 ",
+    "answer": -7.91,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "5 * 8 * 6 - 9 ",
+    "answer": 231,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "6 / 4 + 3 + 7 ",
+    "answer": 11.5,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "4 * 4 + 6 * 5 ",
+    "answer": 46,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "3 - 1 * 7 / 7 ",
+    "answer": 2.0,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "2 - 4 - 7 / 8 ",
+    "answer": -2.88,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "9 + 5 + 9 * 9 ",
+    "answer": 95,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "1 / 5 - 3 - 2 ",
+    "answer": -4.8,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "8 * 3 - 4 + 5 ",
+    "answer": 25,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "3 / 4 - 3 * 7 ",
+    "answer": -20.25,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "7 - 6 - 3 + 4 ",
+    "answer": 2,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "3 * 9 * 5 / 6 ",
+    "answer": 22.5,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "5 - 6 - 2 / 2 ",
+    "answer": -2.0,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "2 * 6 * 6 + 1 ",
+    "answer": 73,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "9 + 6 / 1 - 5 ",
+    "answer": 10.0,
+    "difficulty_level": 5
+  },
+  {
+    "expression": "6 - 9 / 5 / 8 ",
+    "answer": 5.78,
+    "difficulty_level": 5
+  }
+]

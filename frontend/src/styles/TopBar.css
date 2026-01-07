@@ -1,0 +1,90 @@
+.top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(20px);
+  border-radius: 12px;
+  padding: 15px 25px;
+  box-shadow: 0px 0px 12px var(--accent);
+  border: 1px solid var(--accent);
+  color: #fff;
+  margin: 20px auto;
+  width: 80%;
+}
+
+.app-title {
+  font-size: 1.4rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.theme-controls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.color-circle {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.2);
+}
+
+.color-circle:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+.color-circle.selected {
+  outline: 2px solid rgba(255, 255, 255, 0.5);
+}
+
+.color-circle.blue {
+  background: linear-gradient(145deg, #3b82f6, #1e3a8a);
+}
+
+.color-circle.violet {
+  background: linear-gradient(145deg, #8b5cf6, #4c1d95);
+}
+
+.color-circle.teal {
+  background: linear-gradient(145deg, #14b8a6, #0f766e);
+}
+
+.color-circle.amber {
+  background: linear-gradient(145deg, #f59e0b, #b45309);
+}
+
+.separator {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 1.2rem;
+  margin: 0 5px;
+}
+
+.mode-toggle {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  border: none;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(10px);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 1.1rem;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.3);
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.mode-toggle:hover {
+  background: rgba(255, 255, 255, 0.15);
+  transform: scale(1.1);
+}

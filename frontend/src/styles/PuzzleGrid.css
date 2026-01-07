@@ -1,0 +1,106 @@
+.puzzle-grid {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  padding: 25px 30px;
+  /* background: rgba(255, 255, 255, 0.04); */
+  border-radius: 24px;
+  backdrop-filter: blur(25px);
+  /* box-shadow: 0 6px 24px rgba(0, 0, 0, 0.3); */
+  box-shadow: 0 4px 12px var(--accent);
+  transition: all 0.4s ease;
+  color: inherit;
+}
+
+.target-sum {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.accent {
+  color: var(--accent);
+  /* text-shadow: 0 0 6px var(--accent); */
+}
+
+.grid-container {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.grid-row {
+  display: flex;
+  gap: 12px;
+}
+
+.grid-cell {
+  width: 70px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  font-weight: 600;
+  border-radius: 14px;
+  cursor: pointer;
+  user-select: none;
+  color: var(--accent);
+  /* background: rgba(255, 255, 255, 0.04); */
+  background: linear-gradient(145deg,rgba(255, 255, 255, 0.05), rgba(255, 255, 255, 0.02));
+  border: 1.5px solid var(--accent);
+  /* box-shadow: 0 0 6px rgba(0, 0, 0, 0.3), 0 0 10px var(--accent); */
+  transition: transform 0.2s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+.grid-cell:hover {
+  /* transform: translateY(-4px); */
+  box-shadow: 0 0 10px var(--accent);
+}
+
+.grid-cell.selected {
+  background: linear-gradient(145deg, rgba(255, 255, 255, 0.005), var(--accent));
+  box-shadow: 0 0 12px var(--accent);
+  transform: scale(1.05);
+}
+
+.grid-cell.correct {
+  background: linear-gradient(145deg, rgba(34, 197, 94, 0.6), rgba(16, 185, 129, 0.4));
+  border-color: #22c55e;
+  color: #fff;
+  box-shadow: 0 0 14px rgba(34, 197, 94, 0.7);
+}
+
+.grid-cell.wrong {
+  background: linear-gradient(145deg, rgba(248, 113, 113, 0.7), rgba(239, 68, 68, 0.4));
+  border-color: #ef4444;
+  color: #fff;
+  box-shadow: 0 0 14px rgba(239, 68, 68, 0.7);
+}
+
+.grid-cell.disabled {
+  pointer-events: none;
+  opacity: 0.6;
+  filter: grayscale(0.4);
+}
+
+.grid-container.disabled {
+  pointer-events: none;
+  opacity: 0.6;
+}
+
+.result {
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+.result.correct {
+  color: var(--accent);
+  /* text-shadow: 0 0 8px var(--accent); */
+}
+
+/* Light mode tweaks */
+body[data-theme="light"] .grid-cell {
+  color: #000;
+  background: linear-gradient(145deg, var(--accent), rgba(255, 255, 255, 0.8));
+}
